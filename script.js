@@ -1,4 +1,4 @@
-window.AppConfig = {
+AppConfig = {
   accountId: "dcfede6995668caf8cbb0ee865e4ffec",
   modelId: "@cf/meta/llama-3.1-8b-instruct",
   keyEndpoint: "https://proxy-key.onrender.com/",
